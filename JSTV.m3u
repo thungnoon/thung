@@ -203,6 +203,67 @@ http://192.168.5.1:4000/rtp/239.49.0.165:8000
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://tb.zbds.top/logo/山东教育卫视.png" group-title="卫视频道",山东教育卫视
 http://192.168.5.1:4000/rtp/239.49.0.252:8000
 
+#EXTINF:-1 tvg-id="107" tvg-name="新闻综合" tvg-logo="https://epg.deny.vip/df/新闻综合.png" group-title="上海",新闻综合HD
+http://www.rongrong.me:14022/rtp/233.18.204.57:5140
+#EXTINF:-1 tvg-id="103" tvg-name="都市频道" tvg-logo="https://epg.deny.vip/df/都市频道.png" group-title="上海",都市频道HD
+http://www.rongrong.me:14022/rtp/233.18.204.53:5140
+#EXTINF:-1 tvg-id="108" tvg-name="五星体育" tvg-logo="https://epg.deny.vip/df/五星体育.png" group-title="上海",五星体育HD
+http://www.rongrong.me:14022/rtp/233.18.204.58:5140
+#EXTINF:-1 tvg-id="109" tvg-name="第一财经" tvg-logo="https://epg.deny.vip/df/第一财经.png" group-title="上海",第一财经HD
+http://www.rongrong.me:14022/rtp/233.18.204.59:5140
+#EXTINF:-1 tvg-id="118" tvg-name="东方财经" tvg-logo="https://epg.deny.vip/df/东方财经.png" group-title="上海",东方财经HD
+http://www.rongrong.me:14022/rtp/233.18.204.65:5140
+#EXTINF:-1 tvg-id="116" tvg-name="上海教育" tvg-logo="https://epg.deny.vip/df/上海教育.png" group-title="上海",上海教育HD
+http://www.rongrong.me:14022/rtp/233.18.204.63:5140
+#EXTINF:-1 tvg-id="180" tvg-name="欢笑剧场" tvg-logo="https://epg.deny.vip/df/欢笑剧场4K.png" group-title="上海",欢笑剧场4K
+http://www.rongrong.me:14022/rtp/233.18.204.205:5140
+#EXTINF:-1 tvg-id="93" tvg-name="游戏风云" tvg-logo="https://epg.deny.vip/df/游戏风云.png" group-title="上海",游戏风云HD
+http://www.rongrong.me:14022/rtp/233.18.204.44:5140
+#EXTINF:-1 tvg-id="94" tvg-name="生活时尚" tvg-logo="https://epg.deny.vip/df/生活时尚.png" group-title="上海",生活时尚HD
+http://www.rongrong.me:14022/rtp/233.18.204.45:5140
+#EXTINF:-1 tvg-id="96" tvg-name="动漫秀场" tvg-logo="https://epg.deny.vip/df/动漫秀场.png" group-title="上海",动漫秀场HD
+http://www.rongrong.me:14022/rtp/233.18.204.46:5140
+#EXTINF:-1 tvg-id="97" tvg-name="乐游" tvg-logo="https://epg.deny.vip/df/乐游.png" group-title="上海",乐游HD
+http://www.rongrong.me:14022/rtp/233.18.204.47:5140
+#EXTINF:-1 tvg-id="98" tvg-name="都市剧场" tvg-logo="https://epg.deny.vip/df/都市剧场.png" group-title="上海",都市剧场HD
+http://www.rongrong.me:14022/rtp/233.18.204.48:5140
+#EXTINF:-1 tvg-id="99" tvg-name="法治天地" tvg-logo="https://epg.deny.vip/df/法治天地.png" group-title="上海",法治天地HD
+http://www.rongrong.me:14022/rtp/233.18.204.49:5140
+#EXTINF:-1 tvg-id="104" tvg-name="哈哈炫动" tvg-logo="https://epg.deny.vip/df/哈哈炫动.png" group-title="上海",哈哈炫动HD
+http://www.rongrong.me:14022/rtp/233.18.204.54:5140
+#EXTINF:-1 tvg-id="105" tvg-name="东方影视" tvg-logo="https://epg.deny.vip/df/东方影视.png" group-title="上海",东方影视HD
+http://www.rongrong.me:14022/rtp/233.18.204.55:5140
+#EXTINF:-1 tvg-id="120" tvg-name="金色学堂" tvg-logo="https://epg.deny.vip/df/金色学堂.png" group-title="上海",金色学堂HD
+http://www.rongrong.me:14022/rtp/233.18.204.66:5140
+#EXTINF:-1 tvg-id="79" tvg-name="风云足球" tvg-logo="https://epg.deny.vip/cctv/CCTV-FYZQ.png" group-title="央视",风云足球HD
+http://www.rongrong.me:14022/rtp/233.18.204.176:5140
+#EXTINF:-1 tvg-id="80" tvg-name="央视台球" tvg-logo="https://epg.deny.vip/cctv/CCTV-YSTQ.png" group-title="央视",央视台球HD
+http://www.rongrong.me:14022/rtp/233.18.204.177:5140
+#EXTINF:-1 tvg-id="81" tvg-name="兵器科技" tvg-logo="https://epg.deny.vip/cctv/CCTV-BQKJ.png" group-title="央视",兵器科技HD
+http://www.rongrong.me:14022/rtp/233.18.204.178:5140
+#EXTINF:-1 tvg-id="82" tvg-name="世界地理" tvg-logo="https://epg.deny.vip/cctv/CCTV-SJDL.png" group-title="央视",世界地理HD
+http://www.rongrong.me:14022/rtp/233.18.204.179:5140
+#EXTINF:-1 tvg-id="85" tvg-name="女性时尚" tvg-logo="https://epg.deny.vip/cctv/CCTV-NXSS.png" group-title="央视",女性时尚HD
+http://www.rongrong.me:14022/rtp/233.18.204.180:5140
+#EXTINF:-1 tvg-id="86" tvg-name="高尔夫网球" tvg-logo="https://epg.deny.vip/cctv/CCTV-GEFWQ.png" group-title="央视",高尔夫网球HD
+http://www.rongrong.me:14022/rtp/233.18.204.181:5140
+#EXTINF:-1 tvg-id="87" tvg-name="怀旧剧场" tvg-logo="https://epg.deny.vip/cctv/CCTV-HJJC.png" group-title="央视",怀旧剧场HD
+http://www.rongrong.me:14022/rtp/233.18.204.182:5140
+#EXTINF:-1 tvg-id="88" tvg-name="风云剧场" tvg-logo="https://epg.deny.vip/cctv/CCTV-FYJC.png" group-title="央视",风云剧场HD
+http://www.rongrong.me:14022/rtp/233.18.204.183:5140
+#EXTINF:-1 tvg-id="89" tvg-name="第一剧场" tvg-logo="https://epg.deny.vip/cctv/CCTV-DYJC.png" group-title="央视",第一剧场HD
+http://www.rongrong.me:14022/rtp/233.18.204.184:5140
+#EXTINF:-1 tvg-id="90" tvg-name="风云音乐" tvg-logo="https://epg.deny.vip/cctv/CCTV-FYYY.png" group-title="央视",风云音乐HD
+http://www.rongrong.me:14022/rtp/233.18.204.185:5140
+#EXTINF:-1 tvg-id="91" tvg-name="央视文化精品" tvg-logo="https://epg.deny.vip/cctv/CCTV-YSWHJP.png" group-title="央视",央视文化精品HD
+http://www.rongrong.me:14022/rtp/233.18.204.186:5140
+#EXTINF:-1 tvg-id="76" tvg-name="CHC家庭影院" tvg-logo="https://epg.deny.vip/szpd/CHC2.png" group-title="电影",CHC家庭影院HD
+http://www.rongrong.me:14022/rtp/233.18.204.173:5140
+#EXTINF:-1 tvg-id="77" tvg-name="CHC动作电影" tvg-logo="https://epg.deny.vip/szpd/CHC3.png" group-title="电影",CHC动作电影HD
+http://www.rongrong.me:14022/rtp/233.18.204.174:5140
+#EXTINF:-1 tvg-id="78" tvg-name="CHC影迷电影" tvg-logo="https://epg.deny.vip/szpd/CHC1.png" group-title="电影",CHC影迷电影HD
+http://www.rongrong.me:14022/rtp/233.18.204.175:5140
+
 #EXTINF:-1 tvg-id="南京新闻综合" tvg-name="南京新闻综合" tvg-logo="https://tb.zbds.top/logo/南京新闻综合.png" group-title="地方频道",南京新闻综合
 http://192.168.5.1:4000/rtp/239.49.0.25:8192
 #EXTINF:-1 tvg-id="南京教育科技" tvg-name="南京教育科技" tvg-logo="https://tb.zbds.top/logo/南京教育科技.png" group-title="地方频道",南京教育科技
